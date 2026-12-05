@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Samyak Sukhadeve - Portfolio</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            background-color: #444;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px gray;
+        }
+
+        .card h2 {
+            color: darkblue;
+        }
+
+        /* Media Query */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <!-- Inline CSS -->
+        <h1 style="color: yellow;">Samyak Sukhadeve</h1>
+        <p>Computer Science Engineering Student</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Body -->
+    <div class="container">
+
+        <!-- Education -->
+        <div class="card" id="education">
+            <h2>Education</h2>
+            <p>
+                Graduated 10th Standard from Chandrapur.
+            </p>
+            <p>
+                Graduated 12th Standard from Decent Junior College, Nagpur.
+            </p>
+            <p>
+                Currently pursuing B.Tech in Computer Science Engineering
+                at Symbiosis Institute of Technology.
+            </p>
+        </div>
+
+        <!-- Skills -->
+        <div class="card" id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>Basic HTML</li>
+                <li>Basic Academic Writing Skills</li>
+                <li>C Language</li>
+            </ul>
+        </div>
+
+        <!-- Projects -->
+        <div class="card" id="projects">
+            <h2>Project</h2>
+            <p>
+                <strong>Startup Simulation Project</strong>
+            </p>
+            <p>
+                Technical and Professional Communication Skills
+            </p>
+        </div>
+
+        <!-- Contact -->
+        <div class="card" id="contact">
+            <h2>Contact</h2>
+            <p><strong>Mobile:</strong> 9022458690</p>
+            <p>
+                <strong>Email:</strong>
+                samyaksukhadeve16@gmail.com
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            Email: samyaksukhadeve16@gmail.com
+        </p>
+        <p>
+            &copy; 2026 Samyak Sukhadeve. All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
